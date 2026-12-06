@@ -5,6 +5,6 @@ package com.nirakar.java.solid.design.dip.noncompliant;
  */
 public class EmailBill {
     public void sendEmail() {
-        System.out.println("Sending email...");
+        System.out.println("Sending bill as in email...");
     }
 }

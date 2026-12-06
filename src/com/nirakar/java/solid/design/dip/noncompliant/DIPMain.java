@@ -2,7 +2,7 @@ package com.nirakar.java.solid.design.dip.noncompliant;
 
 public class DIPMain {
     public static void main(String[] args) {
-        GeneratePdfBill generatePdfBill = new GeneratePdfBill();
+        PdfBill generatePdfBill = new PdfBill();
         EmailBill emailBill = new EmailBill();
 
         BillGeneratorService billGeneratorService1 = new BillGeneratorService();
