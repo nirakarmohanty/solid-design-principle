@@ -24,3 +24,5 @@ This project demonstrates the implementation of the SOLID design principles in J
 1. Clone the repository:
    ```bash
    git clone https://github.com/nirakarmohanty/solid-design-principle.git
+## Youtube video link
+[(<img width="467" height="250" alt="SOLID Thumbnil" src="https://github.com/user-attachments/assets/e6a2f18b-8823-459f-adb9-f64b97267ca0"/>)](https://youtube.com/watch?v=oM4BTJBfK2g)
