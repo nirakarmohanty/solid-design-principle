@@ -1,4 +1,3 @@
-# solid-design-principle
 # SOLID Design Principles
 
 ## Overview
