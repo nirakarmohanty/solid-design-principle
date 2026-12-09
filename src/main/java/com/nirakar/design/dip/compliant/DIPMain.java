@@ -1,4 +1,4 @@
-package main.java.design.dip.compliant;
+package com.nirakar.design.dip.compliant;
 
 public class DIPMain {
     public static void main(String[] args) {

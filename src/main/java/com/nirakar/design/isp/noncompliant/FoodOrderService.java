@@ -1,4 +1,4 @@
-package main.java.design.isp.noncompliant;
+package com.nirakar.design.isp.noncompliant;
 
 public interface FoodOrderService {
 

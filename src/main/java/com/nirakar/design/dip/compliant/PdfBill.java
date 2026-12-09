@@ -1,4 +1,4 @@
-package main.java.design.dip.compliant;
+package com.nirakar.design.dip.compliant;
 /**
  * GeneratePdfBill class implements the BillGenerator interface.
  * It provides the functionality to generate a bill in PDF format.

@@ -1,4 +1,4 @@
-package main.java.design.srp;
+package com.nirakar.design.srp;
 
 public class InventoryService {
 

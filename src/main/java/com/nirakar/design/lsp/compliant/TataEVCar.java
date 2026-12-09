@@ -1,4 +1,4 @@
-package main.java.design.lsp.compliant;
+package com.nirakar.design.lsp.compliant;
 
 public class TataEVCar implements Car , Rechargeable {
     @Override

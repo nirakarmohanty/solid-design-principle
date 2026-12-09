@@ -1,6 +1,7 @@
-package main.java.design.isp.compliant.impl;
+package com.nirakar.design.isp.compliant.impl;
 
-import main.java.design.isp.compliant.RestaurantOperation;
+
+import com.nirakar.design.isp.compliant.RestaurantOperation;
 
 public class RestaurantOperationImpl implements RestaurantOperation {
     @Override

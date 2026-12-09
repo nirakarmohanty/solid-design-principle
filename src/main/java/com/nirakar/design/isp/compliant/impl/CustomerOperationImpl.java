@@ -1,4 +1,4 @@
-package main.java.design.isp.compliant.impl;
+package com.nirakar.design.isp.compliant.impl;
 
 import main.java.design.isp.compliant.CustomerOperation;
 

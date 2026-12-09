@@ -1,4 +1,4 @@
-package main.java.design.dip.compliant;
+package com.nirakar.design.dip.compliant;
 /**
  * EmailBill class that implements the BillGenerator interface.
  * It provides the implementation for generating a bill and sending it through email.

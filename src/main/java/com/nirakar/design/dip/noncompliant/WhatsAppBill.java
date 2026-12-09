@@ -1,4 +1,4 @@
-package main.java.design.dip.noncompliant;
+package com.nirakar.design.dip.noncompliant;
 
 public class WhatsAppBill {
 

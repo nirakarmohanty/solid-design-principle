@@ -1,4 +1,4 @@
-package main.java.design.isp.compliant;
+package com.nirakar.design.isp.compliant;
 
 public interface DeliveryOperation {
 

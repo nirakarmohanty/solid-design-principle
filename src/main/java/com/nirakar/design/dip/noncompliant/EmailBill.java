@@ -1,4 +1,4 @@
-package main.java.design.dip.noncompliant;
+package com.nirakar.design.dip.noncompliant;
 /**
  * EmailBill class that violates the Dependency Inversion Principle.
  * It is a concrete class that provides the implementation for sending an email.

@@ -1,6 +1,7 @@
-package main.java.design.isp.compliant.impl;
+package com.nirakar.design.isp.compliant.impl;
 
-import main.java.design.isp.compliant.DeliveryOperation;
+
+import com.nirakar.design.isp.compliant.DeliveryOperation;
 
 public class DeliveryOperationImpl implements DeliveryOperation {
     @Override

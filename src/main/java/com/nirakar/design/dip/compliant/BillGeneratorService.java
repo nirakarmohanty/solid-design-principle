@@ -1,4 +1,4 @@
-package main.java.design.dip.compliant;
+package com.nirakar.design.dip.compliant;
 
 /**
  * BillGeneratorService class that depends on the BillGenerator interface.

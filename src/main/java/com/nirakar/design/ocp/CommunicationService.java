@@ -1,4 +1,4 @@
-package main.java.design.ocp;
+package com.nirakar.design.ocp;
 
 import java.util.Objects;
 /*

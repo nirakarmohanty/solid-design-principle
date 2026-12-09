@@ -1,4 +1,4 @@
-package main.java.design.ocp;
+package com.nirakar.design.ocp;
 
 public class OCPMain {
     public static void main(String[] args) {
